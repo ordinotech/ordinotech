@@ -62,10 +62,10 @@ Fail2ban, CrowdSec (agent, bouncers, console cloud, listes de blocage communauta
 Kali Linux, Hydra (attaque par force brute et contre-mesures), Nikto, DVWA, analyse de CVE avec Vulnx (exemple de Dirty Pipe, CVE-2022-0847), reconnaissance avec Sherlock, énumération de sous-domaines, DNS passif, découverte de la capture de handshake Wi-Fi avec un ESP32.
 
 **Supervision et support**
-GLPI 10, diagnostic de pannes, documentation technique, Wazuh, Defender XDR.
+GLPI 10, diagnostic de pannes, documentation technique, Wazuh, Defender XDR (SIEM et SOAR).
 
 **Scripts**
-PowerShell (automatisation avec le Planificateur de tâches, accès MariaDB depuis un script, création en masse de comptes dans AD), Bash.
+PowerShell (automatisation avec le Planificateur de tâches, accès MariaDB depuis un script, création en masse de comptes dans AD), Bash, Python.
 
 ## 🎯 En ce moment
 
