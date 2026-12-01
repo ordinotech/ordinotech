@@ -13,7 +13,7 @@
 
 </div>
 
-# 👋 Bonjour, moi c'est Joliano
+# 👋 Bonjour, moi c'est Loïck
 
 Ce profil regroupe la documentation de mes laboratoires. Chaque dépôt décrit un montage que j'ai réellement déployé, avec les captures, les commandes et les ennuis rencontrés en chemin.
 
