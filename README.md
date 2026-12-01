@@ -13,13 +13,11 @@
 
 </div>
 
-# 👋 Bonjour, je suis Joliano
+# 👋 Bonjour, moi c'est Joliano
 
 Ce profil regroupe la documentation de mes laboratoires. Chaque dépôt décrit un montage que j'ai réellement déployé, avec les captures, les commandes et les ennuis rencontrés en chemin.
 
-Je cherche un **stage en réseaux, cybersécurité ou support TI**, disponible du **1er mars au 7 mai 2027**.
-
-Chez moi, un home lab sous **Proxmox VE**, **VMware Workstation** et **ESXi** héberge des machines virtuelles, des conteneurs LXC et des services Docker. Quand un outil m'intrigue, il tourne généralement sur mon serveur dès le lendemain.
+Chez moi, un home lab sous **Proxmox VE**, **Hyper-V**, **VMware Workstation** et **ESXi** héberge des machines virtuelles, des conteneurs LXC et des services Docker. Quand un outil m'intrigue, il tourne généralement sur mon serveur dès le lendemain.
 
 ## 🎓 Certifications
 
@@ -49,10 +47,10 @@ Apache2, Nginx (reverse proxy, HTTPS), PHP, MariaDB, WordPress, certificats Let'
 Proxmox VE, conteneurs LXC, VMware Workstation et ESXi (datastores, vSwitch, groupes de ports, mesure de la charge avec `esxtop`, `top` et `vmstat`), Docker et Docker Compose, Portainer (stacks, volumes nommés, réseaux externes), partage de connexion VMware (ICS). Services auto-hébergés : PairDrop, Stirling-PDF, ConvertX, IT-Tools, Vaultwarden, Pi-hole, GLPI 10.
 
 **Réseau**
-Cisco (routage statique et dynamique dont OSPF, tunnels GRE, VLAN, interconnexion de sites), OPNsense et pfSense (règles de pare-feu, NAT, redirection de ports, DNS Resolver), VLAN et DHCP, Pi-hole, Tailscale, tunnels Playit.gg, VPN site à site.
+Cisco (routage statique et dynamique dont OSPF, tunnels GRE, VLAN, interconnexion de sites...etc), OPNsense et pfSense (règles de pare-feu, NAT, redirection de ports, DNS Resolver), VLAN et DHCP, Pi-hole, Tailscale, tunnels Playit.gg, VPN site à site.
 
 **Cloud**
-Microsoft Azure, Azure Firewall, groupes de sécurité réseau (NSG), VPN site à site, déploiement cloud.
+Microsoft Azure, Azure Firewall, groupes de sécurité réseau (NSG), VPN site à site, déploiement cloud...
 
 **Téléphonie**
 FreePBX, Asterisk, trunk IAX2, serveur vocal interactif (SVI), musique d'attente, conditions horaires.
@@ -77,4 +75,4 @@ PowerShell (automatisation avec le Planificateur de tâches, accès MariaDB depu
 
 ## 📫 Me joindre
 
-Écris-moi sur LinkedIn pour un stage ou pour échanger sur un projet.
+Écris-moi sur LinkedIn pour échanger sur un projet.
