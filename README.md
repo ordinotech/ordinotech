@@ -19,14 +19,14 @@ Ce profil regroupe la documentation de mes laboratoires. Chaque dépôt décrit 
 
 Je cherche un **stage en réseaux, cybersécurité ou support TI**, disponible du **1er mars au 7 mai 2027**.
 
-Chez moi, un home lab sous **Proxmox VE**, **VMware Workstation** et **ESXi** héberge des machines virtuelles, des conteneurs LXC et des services Docker. Quand un outil m'intrigue, il tourne généralement sur mon serveur dès le lendemain. Je rédige aussi des articles techniques sur LinkedIn : expliquer simplement reste, à mon avis, la meilleure façon de vérifier qu'on a compris.
+Chez moi, un home lab sous **Proxmox VE**, **VMware Workstation** et **ESXi** héberge des machines virtuelles, des conteneurs LXC et des services Docker. Quand un outil m'intrigue, il tourne généralement sur mon serveur dès le lendemain.
 
 ## 🎓 Certifications
 
 - Microsoft **SC-900** : Security, Compliance, and Identity Fundamentals
 - Microsoft **APL-1008** et **APL-5004**
 
-**En préparation :** Cisco CCNA, Microsoft AZ-104 (Azure Administrator) et AZ-800 (identité hybride), CompTIA Security+, AWS Cloud Practitioner, ainsi que des parcours gratuits Fortinet NSE.
+**En préparation :** Cisco CCNA, Microsoft AZ-104 (Azure Administrator) et AZ-800 (identité hybride), CompTIA Security+, AWS Cloud Practitioner, ainsi que des parcours Fortinet NSE.
 
 ## 🧰 Compétences
 
@@ -64,7 +64,7 @@ Fail2ban, CrowdSec (agent, bouncers, console cloud, listes de blocage communauta
 Kali Linux, Hydra (attaque par force brute et contre-mesures), Nikto, DVWA, analyse de CVE avec Vulnx (exemple de Dirty Pipe, CVE-2022-0847), reconnaissance avec Sherlock, énumération de sous-domaines, DNS passif, découverte de la capture de handshake Wi-Fi avec un ESP32.
 
 **Supervision et support**
-GLPI 10, diagnostic de pannes, documentation technique.
+GLPI 10, diagnostic de pannes, documentation technique, Wazuh, Defender XDR.
 
 **Scripts**
 PowerShell (automatisation avec le Planificateur de tâches, accès MariaDB depuis un script, création en masse de comptes dans AD), Bash.
